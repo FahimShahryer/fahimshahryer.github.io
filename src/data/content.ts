@@ -17,7 +17,7 @@ export const profile = {
   github: 'https://github.com/fahimshahryer',
   githubLabel: 'github.com/fahimshahryer',
   linkedin: 'https://www.linkedin.com/in/fahim-shahryer/',
-  cv: '/assets/fahim_shahryer.pdf',
+  cv: '/assets/fahim_shahryer_2026.pdf',
   photo: '/assets/profile.webp',
   available: true,
   currentlyShipping: 'Actionboard · Cloudscockpit',
